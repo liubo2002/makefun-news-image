@@ -1,7 +1,8 @@
 # The World — Friday 4 December 2026
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-news--image--20261204-blue)](https://make.fun/competitions/news-image-20261204?ref=3dypg9cb)
-[![GitHub](https://img.shields.io/badge/GitHub-liubo2002%2Fmakefun--news--image-black)](https://github.com/liubo2002/makefun-news-image)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/liubo2002/makefun-news-image/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/liubo2002/makefun-news-image/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One front page summing up the world news of Friday 4 December 2026, built for the
 make.fun competition **news-image-20261204** ("Sum up 4 December's world news in one image").
